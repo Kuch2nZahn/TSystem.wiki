@@ -6,7 +6,7 @@ Hello and Welcome to the TSystem Wiki!
 
 - [Contributers](#Contributers)
 - [Filemanagement](#Filemanagement)
-- [Module Communication](#Module_Communitcation)
+- [ModuleCommunication](#ModuleCommunication)
 - [Programming](#Programming)
 
 --- 
@@ -19,7 +19,7 @@ Hello and Welcome to the TSystem Wiki!
 
 ---
 
-### Module_Communication
+### ModuleCommunication
 
 ---
 
