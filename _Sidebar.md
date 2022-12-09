@@ -1,4 +1,3 @@
 # Menu
-[Home](home)
-
-[Contributors](contributors)
+- [Home](home)
+- [Contributors](contributors)
