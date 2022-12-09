@@ -12,3 +12,5 @@ For BungeeCord:
 BungeeFileManager bungeeFileManager = new BungeeFileManager(this);
 Configuration configuration = bungeeFileManager.getConfiguration();
 ```
+
+Data can now be read out and saved by default (!via this) file manager, as is normally done in BungeeCord/Spigot/Paper.
